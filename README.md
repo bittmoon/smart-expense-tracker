@@ -1,70 +1,90 @@
-# Getting Started with Create React App
+📊 Smart Expense Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A clean, modern expense tracking application built with React.
+Designed to demonstrate strong fundamentals in state management, UI layout, and usability.
 
-## Available Scripts
+🔗 Live Demo: https://bittmoon.github.io/smart-expense-tracker
 
-In the project directory, you can run:
+📦 Source Code: https://github.com/bittmoon/smart-expense-tracker
 
-### `npm start`
+✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Add expenses with description, amount, category, and optional date
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+View total spending and expense count in real time
 
-### `npm test`
+Filter expenses by category
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Delete expenses with immediate UI updates
 
-### `npm run build`
+Persistent data storage using LocalStorage
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Responsive layout (mobile, tablet, desktop)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Accessible, keyboard-friendly UI
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Dark theme with subtle visual hierarchy
 
-### `npm run eject`
+🛠 Built With
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+React (Create React App)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Functional components & hooks
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Plain CSS with a small design system
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+LocalStorage (client-side persistence)
 
-## Learn More
+No external state libraries or UI frameworks were used to keep the code simple and readable.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🧠 Technical Highlights
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Single source of truth for state
 
-### Code Splitting
+Derived values (totals, counts) computed from state — not stored
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Clear component separation:
 
-### Analyzing the Bundle Size
+App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+ExpenseForm
 
-### Making a Progressive Web App
+Summary
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Filters
 
-### Advanced Configuration
+ExpenseList
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+ExpenseCard
 
-### Deployment
+Focus on layout discipline, spacing rhythm, and usability
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+♿ Accessibility
 
-### `npm run build` fails to minify
+Semantic HTML structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Labels associated with inputs
+
+Visible focus states
+
+Keyboard navigation support
+
+Sufficient color contrast
+
+🚀 Getting Started Locally
+npm install
+npm start
+
+📸 Screenshots
+
+Screenshots are available in the /screenshots folder.
+
+📌 Why This Project
+
+This project was built as a portfolio piece to demonstrate:
+
+Clean React architecture
+
+Thoughtful UI/UX decisions
+
+Production-ready frontend practices
