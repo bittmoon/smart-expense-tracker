@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smart-expense-tracker/static/css/main.6acddacb.css",
+    "main.js": "/smart-expense-tracker/static/js/main.6c0dbf15.js",
+    "index.html": "/smart-expense-tracker/index.html",
+    "main.6acddacb.css.map": "/smart-expense-tracker/static/css/main.6acddacb.css.map",
+    "main.6c0dbf15.js.map": "/smart-expense-tracker/static/js/main.6c0dbf15.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6acddacb.css",
+    "static/js/main.6c0dbf15.js"
+  ]
+}
